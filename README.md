@@ -57,7 +57,7 @@ Run tests: `cd server && npm test`
 
 ## What I'd do next
 
-<!-- TODO: e.g. deploy on AWS (RDS + Lambda for scheduled ingestion), receive logger data over MQTT, email/SMS alerts, rate-of-rise alerts. -->
+Deploy on AWS (RDS + Lambda for scheduled ingestion), receive logger data over MQTT, email/SMS alerts, rate-of-rise alerts.
 
 ## Data attribution
 
