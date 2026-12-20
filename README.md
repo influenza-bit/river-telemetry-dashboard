@@ -2,13 +2,13 @@
 
 A full-stack environmental monitoring app that ingests live rainfall and stream-height readings from Brisbane City Council's telemetry gauges, validates data posted by field data loggers, and flags readings approaching flood thresholds.
 
-**Live demo:** _TODO_ · **Stack:** React, TypeScript, Node.js, Express, PostgreSQL, Vitest, GitHub Actions
+**Live demo:** _Coming Soon_ · **Stack:** React, TypeScript, Node.js, Express, PostgreSQL, Vitest, GitHub Actions
 
 <!-- TODO: screenshot of the dashboard here -->
 
 ## Why I built it
 
-<!-- TODO: 2-3 sentences in your own words. Why monitoring and flood-warning data interests you, and what you wanted to learn. -->
+ I built this project to explore how real-world environmental data can be collected, validated and presented to support better flood monitoring. Working with telemetry data introduced me to the challenges of handling unreliable sensor readings, duplicate submissions and inconsistent timestamps. I wanted to build a full-stack application that goes beyond displaying data, incorporating backend validation, persistent storage and threshold-based alerts.
 
 ## Architecture
 
@@ -57,7 +57,10 @@ Run tests: `cd server && npm test`
 
 ## What I'd do next
 
-Deploy on AWS (RDS + Lambda for scheduled ingestion), receive logger data over MQTT, email/SMS alerts, rate-of-rise alerts.
+- Deploy the application to AWS using RDS and Lambda for scheduled ingestion.
+- Integrate MQTT for real-time communication with field data loggers.
+- Implement automated email/SMS alerts for gauges approaching flood thresholds.
+- Introduce rate-of-rise detection to identify rapidly increasing water levels.
 
 ## Data attribution
 
